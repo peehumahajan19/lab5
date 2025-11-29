@@ -1,1 +1,7 @@
 line 1:Original content
+<<<<<<< HEAD
+=======
+Line 2:Feature E
+Line 3:Feature E
+Line 3:Feature F
+>>>>>>> ffb75c9 (Added feature F)
