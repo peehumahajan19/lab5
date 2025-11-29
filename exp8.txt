@@ -4,4 +4,9 @@ line 1:Original content
 Line 2:Feature E
 Line 3:Feature E
 Line 3:Feature F
+<<<<<<< HEAD
 >>>>>>> ffb75c9 (Added feature F)
+=======
+Line 4:Feature S
+>>>>>>> 69b3c58 (Added feature S)
+Line 4:Feature T
